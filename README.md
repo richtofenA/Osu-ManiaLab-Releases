@@ -1,6 +1,6 @@
 # 拍差 · ManiaLab
 
-**[下载 ManiaLab-Universal.exe](https://github.com/richtofenA/Osu-ManiaLab-Releases/releases/download/v1.1.0/ManiaLab-Universal.exe)**　·　Windows 10 / 11 x64　·　66.1 MiB　·　[查看 v1.1.0 发布说明](https://github.com/richtofenA/Osu-ManiaLab-Releases/releases/tag/v1.1.0)
+**[下载 ManiaLab-Universal.exe](https://github.com/richtofenA/Osu-ManiaLab-Releases/releases/download/v1.2.0/ManiaLab-Universal.exe)**　·　Windows 10 / 11 x64　·　67.3 MiB　·　[查看 v1.2.0 发布说明](https://github.com/richtofenA/Osu-ManiaLab-Releases/releases/tag/v1.2.0)
 
 拍差从本机 osu!stable 的原生 osu!mania 4K 回放中，找出按太快、按慢了、漏按和多按的位置。选中一段就能放慢练习，还能对照前几次的表现。
 
@@ -29,7 +29,7 @@
 - **独立播放器**　首次选择「准备独立播放器」，程序从 NuGet 和 PyPI 下载并校验约 171 MiB 的组件。完成后选择片段，按 Enter 开始、F2 重试。准备页或结算页可用 F3 降速、F4 提速。断网后可复用已准备好的组件，更新版本时可能需要重新准备。
 - **倍速和键位**　两种练习方式都可选当局的 0.6×、0.7×、0.8×、0.9× 或 1×。1× 保留当局的 HT、DT 或 NC 效果。展开「练习键位」可自定义或恢复自动读取。识别失败时会提示暂用 D F J K。
 - **长期手感**　查看多局顶判率、彩判率、各轨表现及键型统计。
-- **水平估计**　对照 B20 与 R50，查看各键型的表现和代表曲目。
+- **水平估计**　对照 B20 与 R50，查看各键型的表现和代表曲目。星级、单局估计和能力雷达均在本机计算。估计结果仅供参考，不代表官方段位。
 
 ## 常见问题
 
@@ -47,8 +47,8 @@
 
 本版 EXE 暂无代码签名，下载时可能出现信誉提示。请核对仓库地址和下列 SHA-256。如校验不符，请勿运行。
 
-`ManiaLab-Universal.exe`　·　69,344,256 字节
+`ManiaLab-Universal.exe`　·　70,615,552 字节
 
 ```text
-ec216c17dd4f7e73ecf1821af535034030e21c38c29061888b0cfb57c8de18fd
+b4d7991c2bbc2e8ca32e69ddfd054b93d0a967b20af9bab2f3c18dbb8bd7292a
 ```
